@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+openpyxl
+pydantic
+python-multipart
+networkx
+openai
+statsmodels
+scikit-learn
+matplotlib
